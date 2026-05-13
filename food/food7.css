@@ -1,0 +1,42 @@
+/* blog */
+.blog-post img {
+  width: 40%;
+  object-fit: cover;
+}
+
+.top6 {
+  height: 290px;
+
+}
+
+@media(max-width:768px) {
+  .blog-post {
+    flex-direction: column;
+  }
+
+  .blog-post img {
+    width: 100%;
+  }
+}
+
+/* footer */
+.flex {
+  width: 50px;
+  height: 50px;
+
+}
+
+footer {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/food/image/dark2.jpg);
+  padding-top: 120px;
+  padding-bottom: 30px;
+}
+
+footer p,
+footer a {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+footer img {
+  max-width: 75px;
+}
